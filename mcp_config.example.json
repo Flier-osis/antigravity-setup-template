@@ -1,0 +1,10 @@
+﻿{
+  "mcpServers": {
+    "geminidock": {
+      "command": "node",
+      "args": [
+        "<PROJECTS_DIR>\\geminidock-win\\server.mjs"
+      ]
+    }
+  }
+}
